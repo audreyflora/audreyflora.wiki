@@ -5,14 +5,14 @@ Usually, PayPal accounts are either personal or business. There are some fundame
 # Differences Between Personal and Business Paypal Accounts
 There are some essential differences between personal and business PayPal accounts. The key differences are-
 
-* 1. > Paypal personal accounts are recommended for those persons who shop and pay online, but the business accounts are recommended for merchants who operate under a group name or company.
-* 1. > Paypal offers additional features only for business account holders.
-* 1. > A buyer can see the full name of the seller in a PayPal personal account, but in a business account, the buyer will see only the business name.
-* 1. > Paypal personal account charges fees only for accepting debit and credit cards online, but business accounts charge fees for every purchase.
-* 1. > There is no automatic way to downgrade your business account to a personal account, but you can turn your personal PayPal account into a business account.
-* 1. > A Paypal business account provides more privacy than a personal account.
-* 1. > Business account holders can track payments, profits, and more, but personal account holders can’t do these things.
-* 1. > Personal account users who often sell goods and services online have limited access to merchant services.
+1. Paypal personal accounts are recommended for those persons who shop and pay online, but the business accounts are recommended for merchants who operate under a group name or company.
+2. Paypal offers additional features only for business account holders.
+3. A buyer can see the full name of the seller in a PayPal personal account, but in a business account, the buyer will see only the business name.
+4. Paypal personal account charges fees only for accepting debit and credit cards online, but business accounts charge fees for every purchase.
+* There is no automatic way to downgrade your business account to a personal account, but you can turn your personal PayPal account into a business account.
+5. A Paypal business account provides more privacy than a personal account.
+6. Business account holders can track payments, profits, and more, but personal account holders can’t do these things.
+7. Personal account users who often sell goods and services online have limited access to merchant services.
 
 # Which Account Is Best for You
 It is not easy to find the best Paypal account because Paypal offers different types of features for each account. If you are a seasonal seller or making the transaction with your family and friends is your only purpose, then you can go with PayPal personal and premier account.
