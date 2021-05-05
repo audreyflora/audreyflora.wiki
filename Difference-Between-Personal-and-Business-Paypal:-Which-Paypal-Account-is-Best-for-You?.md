@@ -1,6 +1,6 @@
 Paypal is the name of a service by which online shoppers and businesses can make transactions. It is an easy and quick way of sending and requesting money online. It allows you to transfer money to family, friends, and online shops. Paypal promotes online buyings and also hides the financial information of the merchants. You can send and receive payments with all PayPal accounts.
 
-Usually, PayPal accounts are either personal or business. There are some fundamental differences between these accounts.  Paypal personal account holders can make transactions with the person or customer who also has a Paypal account. But the Paypal business account holders can accept payments using a credit card without having a customer who has a Paypal account. To learn more about this topic you can visit [Paypal Unlocked](https://paypalunlocked.com/)
+Usually, PayPal accounts are either personal or business. There are some fundamental differences between these accounts.  Paypal personal account holders can make transactions with the person or customer who also has a Paypal account. But the Paypal business account holders can accept payments using a credit card without having a customer who has a Paypal account. To learn more about this topic you can visit [Paypal Unlocked](https://paypalunlocked.com/).
 
 # Differences Between Personal and Business Paypal Accounts
 There are some essential differences between personal and business PayPal accounts. The key differences are-
